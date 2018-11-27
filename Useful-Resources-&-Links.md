@@ -7,3 +7,4 @@
 * [Listenable Events](https://reactjs.org/docs/events.html)
 * [Conditional Rendering](https://reactjs.org/docs/conditional-rendering.html)
 * [Lists and Keys](https://reactjs.org/docs/lists-and-keys.html)
+* [Manage Application State with Mobx-state-tree](https://egghead.io/courses/manage-application-state-with-mobx-state-tree)
